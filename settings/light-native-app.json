@@ -1,0 +1,9 @@
+{
+  "node-full-path": "",
+  "port": 11647,
+  
+  "open-browser-on-startup": true,
+  "default-browser-full-path": "",
+  
+  "launcher-debug": false
+}

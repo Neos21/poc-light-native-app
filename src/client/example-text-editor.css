@@ -1,0 +1,75 @@
+.example-text-editor {
+  min-height: 100vh;
+  padding: 32px;
+  color: #1f1f1f;
+  font-family: "Noto Sans JP", "Noto Sans CJK JP", Meiryo, sans-serif;
+  background: #f2f1ec;
+}
+
+.example-text-editor .card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .12);
+}
+
+.example-text-editor .title {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.example-text-editor .lead {
+  margin: 0 0 20px;
+  color: #4a4a4a;
+}
+
+.example-text-editor .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.example-text-editor .input,
+.example-text-editor .textarea {
+  border: 1px solid #c9c6be;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: .9rem;
+  background: #fbfaf8;
+  color: #1f1f1f;
+}
+
+.example-text-editor .textarea {
+  min-height: 260px;
+  resize: vertical;
+}
+
+.example-text-editor .actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.example-text-editor .button {
+  border: none;
+  background: #2f5d62;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.example-text-editor .button:disabled {
+  cursor: not-allowed;
+  background: #9aa7a3;
+}
+
+.example-text-editor .status {
+  margin: 8px 0 0;
+  font-size: .9rem;
+  color: #2f5d62;
+}
