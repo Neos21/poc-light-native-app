@@ -36,9 +36,9 @@ $ cp ./settings/light-native-app.json ./dist/light-native-app.json
 
 # 約 10MB でネイティブ風に動作する Node.js アプリケーションが構築できました
 $ tree dist/ --du -h
-[9.7M]  dist/
-├── [176K]  assets/
-│   ├── [9.7K]  index.js
+[9.8M]  dist/
+├── [251K]  assets/
+│   ├── [ 85K]  index.js
 │   └── [162K]  public/
 │       ├── [ 15K]  favicon.ico
 │       ├── [1.1K]  index.css
@@ -49,7 +49,7 @@ $ tree dist/ --du -h
   10M used in 3 directories, 7 files
 ```
 
-`light-native-app.exe` を実行してください。
+`dist/` ディレクトリごと持ち運んで、`light-native-app.exe` を実行してください。
 
 
 ## 構成要素
