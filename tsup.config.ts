@@ -10,7 +10,6 @@ export default defineConfig({
   bundle: true,  // 依存関係を同梱する
   noExternal: ['hono', '@hono/node-server'],
   external: [],  // 何も除外しない
-  //splitting: false,  // 1ファイルにまとめる
   clean: false,
   sourcemap: false
 });

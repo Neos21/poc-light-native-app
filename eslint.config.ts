@@ -78,7 +78,7 @@ export default defineConfig([
           // 定数 (const) も含めて一括で指定する
           'selector': 'variable',
           'modifiers': ['const'],
-          'format': ['camelCase'] 
+          'format': ['camelCase']
         }
       ]
     }
